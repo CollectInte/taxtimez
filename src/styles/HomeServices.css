@@ -1,0 +1,495 @@
+.financial-continer{
+    color:white;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* border:1px solid white; */
+}
+/* for tablets */
+.financial-container-two{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+        gap: 20px; /* Optional: space between divs */
+        padding: 20px;
+        /* border:1px solid white; */
+        color:white;
+        padding:100px;
+}
+.financial-head{
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;                    
+    font-size: 54px;  
+    margin-top:50px;
+    padding-top:5px;
+}
+.financial-para{
+    font-family: 'Inter', sans-serif;
+    font-weight: 400px;                    
+    font-size: 36px;  
+    text-align:center;
+    margin-top:15px;
+    padding:0;
+}
+.grid-item {
+  position: relative;
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 288px;
+  height: 443px;
+  margin: 50px;
+  border-radius: 3%;
+  padding: 1px; /* Simulate border thickness */
+  background: linear-gradient( to right bottom ,
+   
+    
+     #2F45D2 0%,
+          #2F45D2 10%,
+           #2F45D2 20%,
+     #C915A8 35%,
+    
+     #C915A8 75%,
+     #2F45D2 100%
+         
+  );
+  box-sizing: border-box;
+}
+.grid-list-para{
+   font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  font-weight: 400; /* Regular weight */
+  text-align:left;
+  line-height: 30px;
+    margin-top:25px;
+
+}
+.grid-item-inner {
+  width: 100%;
+  height: 100%;
+  background-color: #000035;
+  border-radius: 4%;
+  padding: 20px;
+  color: white;
+  box-sizing: border-box;
+}
+
+
+
+/* Wrapper creates the gradient border */
+.grid-list-wrapper {
+  position: absolute;
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  top: 10px;
+  right: -15px;
+  width: 295px;
+  height: 450px;
+  border-radius: 4%; /* Rounded corners */
+  background: linear-gradient(to right bottom ,
+   #FFFFFF 0%,
+   #FFFFFF 15%,
+    #999999 30%,
+     #999999 70%
+     
+ 
+    );
+  padding:2px; /* Border thickness */
+  z-index: 150;
+  box-sizing: border-box;
+}
+
+/* Inner box with solid background */
+.grid-list {
+  width: 100%;
+  height: 100%;
+  border-radius: 3%; /* Slightly smaller radius */
+  background-color: #000035;
+  padding: 30px;
+  box-sizing: border-box;
+  color: white;
+}
+.double-rec{
+      width: 60px;
+      height: 60px;
+     
+      border-top: 1px solid #ffffff;
+      border-left: 1px solid #ffffff;
+      padding:0;
+      box-sizing: border-box;
+}
+.double-rec-one{
+      width: 90%;
+      height: 90%;
+      border-top: 1px solid #ffffff;
+      border-left: 1px solid #ffffff;
+      padding: 15px;
+      box-sizing: border-box;
+      margin:3px;
+    
+}
+.double-rec-one {
+  white-space: nowrap;  /* Prevents wrapping */
+  font-size: 23px;       /* Adjust as needed */
+}
+.about-head{
+   white-space: nowrap;  /* Prevents wrapping */
+  font-size: 35px; 
+  text-align:left;   
+}
+.double-rec-one span {
+  display: inline;       /* Ensure it's inline, though default is inline */
+}
+
+.tax-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 150px;
+  width: 150px;
+  margin: 0 auto; /* Center horizontally inside parent */
+  padding: 10px; /* Optional: space around image */
+  box-sizing: border-box;
+}
+
+.tax-icon img {
+  max-width: 100%;
+  max-height: 100%;
+  display: block;
+}
+
+.about-boxes{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+@media (min-width:768px) and (max-width: 1024px) {
+    .financial-container-two{
+            grid-template-columns: repeat(2, 1fr);
+            margin:0;
+            padding:0;
+    }
+    .financial-head{
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;                    
+    font-size: 45px;  
+    margin-top:45px;
+    padding-top:5px;
+}
+.financial-para{
+    font-family: 'Inter', sans-serif;
+    font-weight: 400px;                    
+    font-size: 30px;  
+    text-align:center;
+    margin-top:15px;
+    padding:0;
+}
+.grid-item {
+  position: relative;
+  display:flex;
+  flex-direction: column;
+  justify-content: left;
+  align-items: center;
+  width: 250px;
+  height: 500px;
+  margin: 50px;
+  border-radius: 3%;
+  padding: 1px; /* Simulate border thickness */
+  background: linear-gradient( to right bottom ,
+   
+    
+     #2F45D2 0%,
+          #2F45D2 10%,
+           #2F45D2 20%,
+     #C915A8 35%,
+    
+     #C915A8 75%,
+     #2F45D2 100%
+         
+  );
+  box-sizing: border-box;
+}
+.grid-list-para{
+   font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  font-weight: 400; /* Regular weight */
+  text-align:left;
+  line-height: 30px;
+    margin-top:25px;
+
+}
+.grid-item-inner {
+  width: 100%;
+  height: 100%;
+  background-color: #000035;
+  border-radius: 4%;
+  padding: 20px;
+  color: white;
+  box-sizing: border-box;
+}
+
+
+
+/* Wrapper creates the gradient border */
+.grid-list-wrapper {
+  position: absolute;
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  top: 10px;
+  right: -15px;
+  width: 250px;
+  height: 500px;
+  border-radius: 4%; /* Rounded corners */
+  background: linear-gradient(to right bottom ,
+   #FFFFFF 0%,
+   #FFFFFF 15%,
+    #999999 30%,
+     #999999 70%
+     
+ 
+    );
+  padding:2px; /* Border thickness */
+  z-index: 150;
+  box-sizing: border-box;
+}
+
+/* Inner box with solid background */
+.grid-list {
+  width: 100%;
+  height: 100%;
+  border-radius: 3%; /* Slightly smaller radius */
+  background-color: #000035;
+  padding: 30px;
+  box-sizing: border-box;
+  color: white;
+}
+.double-rec{
+      width: 60px;
+      height: 60px;
+     
+      border-top: 1px solid #ffffff;
+      border-left: 1px solid #ffffff;
+      padding:0;
+      box-sizing: border-box;
+}
+.double-rec-one{
+      width: 90%;
+      height: 90%;
+      border-top: 1px solid #ffffff;
+      border-left: 1px solid #ffffff;
+      padding: 15px;
+      box-sizing: border-box;
+      margin:3px;
+    
+}
+.double-rec-one {
+  white-space: nowrap;  /* Prevents wrapping */
+  font-size: 23px; 
+  margin-bottom:20px      /* Adjust as needed */
+}
+
+.double-rec-one span {
+  display: inline;   
+      /* Ensure it's inline, though default is inline */
+}
+
+.tax-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 150px;
+  width: 150px;
+  margin: 0 auto; /* Center horizontally inside parent */
+  padding: 10px; /* Optional: space around image */
+  box-sizing: border-box;
+}
+
+.tax-icon img {
+  max-width: 100%;
+  max-height: 100%;
+  display: block;
+}
+}
+
+
+/* @media (max-width: 768px) {
+  .financial-container-two
+   {
+    grid-template-columns: repeat(1, 1fr); 
+    
+  }
+   .financial-head{
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;                    
+    font-size: 45px;  
+    margin-top:15px;
+    padding-top:5px;
+}
+.financial-para{
+    font-family: 'Inter', sans-serif;
+    font-weight: 400px;                    
+    font-size: 30px;  
+    text-align:center;
+    margin-top:15px;
+    padding:0;
+}
+} */
+
+
+@media (max-width: 767px) {
+    .financial-container-two{
+            grid-template-columns: repeat(1, 1fr);
+            margin:0;
+            padding:0;
+            row-gap: 50px;
+            
+    }
+    .financial-head{
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;                    
+    font-size: 40px;  
+    margin:15px;
+    padding-top:5px;
+    text-align:center;
+    padding-top:50px;
+}
+.financial-para{
+    font-family: 'Inter', sans-serif;
+    font-weight: 400px;                    
+    font-size: 25px;  
+    text-align:center;
+    margin:15px;
+    padding:0;
+  }
+.grid-item {
+  margin:auto;
+  padding:auto;
+  position: relative;
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 300px;
+  height: 420px;
+  border-radius: 3%;
+  padding: 1px; /* Simulate border thickness */
+  background: linear-gradient( to right bottom ,
+   
+    
+     #2F45D2 0%,
+          #2F45D2 10%,
+           #2F45D2 20%,
+     #C915A8 35%,
+    
+     #C915A8 75%,
+     #2F45D2 100%
+         
+  );
+  box-sizing: border-box;
+}
+.grid-list-para{
+   font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  font-weight: 400; /* Regular weight */
+  text-align:left;
+  line-height: 30px;
+  margin-top:25px;
+}
+.grid-item-inner {
+  width: 100%;
+  height: 100%;
+  background-color: #000035;
+  border-radius: 4%;
+  padding: 20px;
+  color: white;
+  box-sizing: border-box;
+}
+
+
+
+/* Wrapper creates the gradient border */
+.grid-list-wrapper {
+  position: absolute;
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  top: 10px;
+  right: -15px;
+  width: 300px;
+  height: 420px;
+  border-radius: 4%; /* Rounded corners */
+  background: linear-gradient(to right bottom ,
+   #FFFFFF 0%,
+   #FFFFFF 15%,
+    #999999 30%,
+     #999999 70%
+     
+ 
+    );
+  padding:2px; /* Border thickness */
+  z-index: 150;
+  box-sizing: border-box;
+}
+
+/* Inner box with solid background */
+.grid-list {
+  width: 100%;
+  height: 100%;
+  border-radius: 3%; /* Slightly smaller radius */
+  background-color: #000035;
+  padding: 30px;
+  box-sizing: border-box;
+  color: white;
+}
+.double-rec{
+      width: 60px;
+      height: 60px;
+     
+      border-top: 1px solid #ffffff;
+      border-left: 1px solid #ffffff;
+      padding:0;
+      box-sizing: border-box;
+}
+.double-rec-one{
+      width: 90%;
+      height: 90%;
+      border-top: 1px solid #ffffff;
+      border-left: 1px solid #ffffff;
+      padding: 15px;
+      box-sizing: border-box;
+      margin:3px;
+    
+}
+.double-rec-one {
+  white-space: nowrap;  /* Prevents wrapping */
+  font-size: 23px;       /* Adjust as needed */
+}
+
+.double-rec-one span {
+  display: inline;       /* Ensure it's inline, though default is inline */
+}
+
+.tax-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 150px;
+  width: 150px;
+  margin: 0 auto; /* Center horizontally inside parent */
+  padding: 10px; /* Optional: space around image */
+  box-sizing: border-box;
+}
+
+.tax-icon img {
+  max-width: 100%;
+  max-height: 100%;
+  display: block;
+}
+}

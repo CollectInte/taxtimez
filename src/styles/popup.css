@@ -1,0 +1,235 @@
+/* MyCalendarStyles.css */
+
+/* Container background */
+.mycal-container {
+  background-color: #010101;
+  min-height: 70vh;
+  width: 100%;
+  padding: 2rem;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+/* Flex row */
+.mycal-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  gap: 2rem;
+}
+
+/* Left column */
+.mycal-left-col {
+  flex: 1 1 40%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Right column */
+.mycal-right-col {
+  flex: 1 1 55%;
+}
+
+/* Card style */
+.mycal-card {
+  background-color: #1a1a1a;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
+  color: #ffffff;
+}
+
+/* Headings */
+.mycal-heading {
+  color: #A37600;
+  margin-bottom: 1rem;
+}
+
+/* Calendar wrapper for custom sizing */
+.custom-calendar {
+  width: 500px;
+  height: auto;
+}
+
+/* Calendar base */
+.react-calendar {
+  width: 100%;
+  max-width: 100%;
+  background-color:transparent;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  font-size: 18px;
+  padding: 10px;
+}
+
+/* Navigation bar */
+.react-calendar__navigation {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+/* Navigation buttons (Prev, Next, Month/Year) */
+.react-calendar__navigation button {
+  flex-grow: 1;
+  height: 50px;
+  font-size: 18px;
+  margin: 5px;
+  background-color: #AAB2D2 !important;
+  color: white;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Calendar day buttons (tiles) */
+.react-calendar__tile {
+  height: 40px;
+  font-size: 18px;
+  padding: 5px 5px;
+  background-color: #AAB2D2 !important;
+  color: #000 !important;
+  border: 1px solid black;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 25px;
+}
+
+/* Highlight today's date */
+.react-calendar__tile--now {
+  background-color: #ffdd57 !important;
+  color: #000 !important;
+  border-radius: 2%;
+}
+
+/* Highlight selected date */
+.react-calendar__tile--active {
+  background-color: #004aad !important;
+  color: white !important;
+  border-radius: 2%;
+}
+
+/* List styling */
+.mycal-card ul {
+  padding-left: 1.25rem;
+  list-style-type: disc;
+}
+
+.mycal-card li {
+  margin-bottom: 0.5rem;
+  color: #d1d1d1;
+}
+
+/* Popup Style */
+.popupStyle {
+  position: fixed;
+  top: 15%;
+  left: 50%;
+  transform: translate(-50%, -20%);
+  z-index: 1050;
+  background: black;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+  width: 50%;
+}
+
+/* Responsive: stack columns on small screens */
+@media (max-width: 767px) {
+  .mycal-container {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    width: 100%;
+    z-index: 3000;
+    padding: 1rem;
+  }
+
+  .mycal-row {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  /* Adjust Popup for mobile */
+  .popupStyle {
+    position: relative;
+    top: 55%;
+    left: 0;
+    transform: translate(-50%, -20%);
+    background: black;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+    width: 80%;
+    z-index: 3000;
+  }
+
+  /* Left and Right Column Adjustments */
+  .mycal-left-col,
+  .mycal-right-col {
+    flex: 1 1 100%;
+  }
+
+  /* Calendar wrapper for custom sizing */
+  .custom-calendar {
+    width: 80%;
+    height: auto;
+  }
+
+  /* Adjust font sizes */
+  .mycal-heading {
+    font-size: 18px; /* Smaller size for mobile */
+  }
+
+  .react-calendar {
+    font-size: 16px; /* Smaller calendar text */
+  }
+
+  .react-calendar__tile {
+    font-size: 16px; /* Smaller tile text */
+  }
+
+  /* Change hover to focus or active for mobile */
+  .react-calendar__tile:hover {
+    background-color: #AAB2D2 !important;
+    color: #000 !important;
+    border-radius: 6px;
+  }
+
+  /* Adjust layout on small screens */
+  .mycal-left-col,
+  .mycal-right-col {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+}
+
+/* Event Circle Styling */
+.event-circle {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 1px solid #A37600;
+  color: #A37600;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+  padding: 8px;
+}
+
+.event-month {
+  font-size: 16px;
+  line-height: 1;
+}
+
+.event-day {
+  font-size: 16px;
+  line-height: 1;
+}

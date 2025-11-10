@@ -1,0 +1,113 @@
+.topbar {
+  height: 100px;
+  background-color: #57606f;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  font-size: 24px;
+  font-weight: bold;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  box-sizing: border-box;
+}
+
+.topbar-open {
+  margin: 0;
+  padding: 0;
+}
+
+.topbar-closed {
+  margin-left: 0px;
+}
+
+.topbar h1 {
+  margin-left: 20px;
+  font-size: 28px;
+}
+
+.logout-button {
+  background-color: red;
+  color: white;
+  width: 150px;
+  height: 60px;
+  margin-right: 20px;
+  font-size: 22px;
+  font-weight: 700;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.logout-button:hover {
+  background-color: darkred;
+}
+
+/* Tablets (768px to 991px) */
+@media (max-width: 991px) {
+  .topbar {
+    height: 80px;
+    padding: 0 15px;
+    font-size: 20px;
+  }
+
+  .topbar h1 {
+    font-size: 24px;
+    margin-left: 10px;
+  }
+
+  .logout-button {
+    width: 120px;
+    height: 50px;
+    font-size: 18px;
+    margin-right: 10px;
+  }
+}
+
+/* Mobile devices (less than 768px) */
+@media (max-width: 767px) {
+.topbar {
+  height: 70px;
+ 
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  font-size: 24px;
+  font-weight: bold;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  box-sizing: border-box;
+}
+
+.topbar-open {
+  margin-left:-100px;
+  padding: 0;
+}
+
+.topbar-closed {
+  margin-left: -15px;
+}
+
+.topbar h1 {
+  margin-left: 20px;
+  font-size: 20px;
+}
+
+.logout-button {
+  background-color: red;
+  color: white;
+  width: 100px;
+  height: 40px;
+  margin-right: 20px;
+  font-size: 17px;
+  font-weight: 700;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+
+}

@@ -1,0 +1,84 @@
+.dash-sidebar {
+  width: 200px;
+  background-color: #2f3542;
+  color: white;
+  height: 100vh;
+  padding: 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  transition: width 0.3s ease;
+  overflow-x: hidden;
+  z-index: 100;
+}
+
+.dash-sidebar.closed {
+  width: 60px;
+}
+
+.dash-sidebar-toggle {
+  position: absolute;
+  top: 15px;
+  left: 150px;
+  font-size: 20px;
+  color: white;
+  cursor: pointer;
+  z-index: 2;
+  background: none;
+  border: none;
+}
+
+.dash-sidebar.closed .dash-sidebar-toggle {
+  left: 20px;
+}
+
+.dash-sidebar-title {
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+
+.dash-sidebar-list {
+  list-style: none;
+  padding: 0;
+}
+
+.dash-sidebar-list li {
+  margin: 25px 0;
+}
+
+.dash-sidebar-link {
+  color: white;
+  font-size: 20px;
+  text-decoration: none !important;
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+  .dash-sidebar {
+    width: 120px;
+    padding: 10px;
+    height:100vh;
+  }
+
+  .dash-sidebar.closed {
+    width: 50px;
+  }
+
+  .dash-sidebar-link {
+    font-size: 14px;
+  }
+   .dash-sidebar-toggle {
+  position: absolute;
+  top: 15px;
+  left:90px;
+  font-size: 20px;
+  color: white;
+  cursor: pointer;
+  z-index: 2;
+  background: none;
+  border: none;
+}
+  .dash-sidebar-list li {
+    margin: 15px 0;
+  }
+}

@@ -1,0 +1,486 @@
+.about-image{
+    background-image: url("../../public/images/home/banner/waves.png");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width:100%;
+    height:550px;
+    margin:0;
+    padding:0;
+    
+}
+.about-background{
+  border:1px solid white;
+  border-radius:15px;
+  margin:10px;
+  height:auto;
+  padding:50px 5px 
+}
+.about-boxes{
+    margin-top:-50px
+}
+
+.about-head{
+    color:white;
+    font-size:24px;
+    text-align:center;
+    padding-top:100px;
+}
+
+.about-para{
+    color:white;
+    text-align:center;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 40px;
+    padding-top:50px;
+    width:1100px;
+    margin:auto;
+    height:auto;
+    /* border:1px solid white; */
+    line-height:50px;
+    text-align:center;
+}
+.grid-item-about {
+  position: relative;
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 250px;
+  height: 350px;
+  border-radius: 3%;
+  padding: 1px; /* Simulate border thickness */
+  background: linear-gradient( to right bottom ,
+   
+    
+     #2F45D2 0%,
+          #2F45D2 10%,
+           #2F45D2 20%,
+     #C915A8 35%,
+    
+     #C915A8 75%,
+     #2F45D2 100%
+         
+  );
+  box-sizing: border-box;
+}
+.grid-list-para-about{
+   font-family: 'Inter', sans-serif;
+  font-size: 17px;
+  font-weight: 500; /* Regular weight */
+  text-align:left;
+  line-height: 30px;
+}
+.grid-item-inner-about {
+  width: 100%;
+  height: 100%;
+  background-color: #000035;
+  border-radius: 4%;
+  padding: 20px;
+  color: white;
+  box-sizing: border-box;
+}
+
+
+
+/* Wrapper creates the gradient border */
+.grid-list-wrapper-about {
+  position: absolute;
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  top: 10px;
+  right: -15px;
+  width: 250px;
+  height: 350px;
+  border-radius: 4%; /* Rounded corners */
+  background: linear-gradient(to right bottom ,
+   #FFFFFF 0%,
+   #FFFFFF 15%,
+    #999999 30%,
+     #999999 70%
+     
+ 
+    );
+  padding:2px; /* Border thickness */
+  z-index: 150;
+  box-sizing: border-box;
+}
+
+/* Inner box with solid background */
+.grid-list-about {
+  width: 100%;
+  height: 100%;
+  border-radius: 3%; /* Slightly smaller radius */
+  background-color: #000035;
+  padding: 30px;
+  box-sizing: border-box;
+  color: white;
+}
+
+.about-head{
+  margin:0;
+  padding:0;
+}
+.tax-icon-about{
+  text-align:center
+}
+.grid-list-para-about{
+  margin:5px;
+  text-align:left
+}
+@media (min-width:768px) and (max-width: 1024px) {
+    .about-image{
+    background-image: url("../../public/images/home/banner/waves.png");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width:100%;
+    height:600px;
+    margin:0;
+    padding:20px;
+    
+}
+/* .about-boxes{
+    margin-top:-50px
+} */
+
+.about-head{
+    color:white;
+    text-align:center;
+    padding-top:100px;
+}
+
+.about-para{
+    color:white;
+    text-align:center;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 30px;
+    width:80%;
+    margin:auto;
+    height:auto;
+    /* border:1px solid white; */
+    line-height:50px;
+}
+.about-boxes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 columns */
+  grid-template-rows: repeat(2, 1fr);   /* 2 rows (auto height) */
+  margin:0;
+  row-gap: 50px;
+  column-gap: 80px;
+}
+.grid-item-about{
+  position: relative;
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 250px;
+  height: 520px;
+  border-radius: 3%;
+  padding: 1px; /* Simulate border thickness */
+  background: linear-gradient( to right bottom ,
+   
+    
+     #2F45D2 0%,
+          #2F45D2 10%,
+           #2F45D2 20%,
+     #C915A8 35%,
+    
+     #C915A8 75%,
+     #2F45D2 100%
+         
+  );
+  box-sizing: border-box;
+}
+.grid-list-para-about{
+   font-family: 'Inter', sans-serif;
+  font-size: 17px;
+  font-weight: 500; /* Regular weight */
+  text-align:left;
+  line-height: 30px;
+}
+.grid-item-inner-about {
+  width: 100%;
+  height: 100%;
+  background-color: #000035;
+  border-radius: 4%;
+  padding: 20px;
+  color: white;
+  box-sizing: border-box;
+}
+
+
+
+/* Wrapper creates the gradient border */
+.grid-list-wrapper-about {
+  position: absolute;
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  top: 10px;
+  right: -15px;
+  width: 250px;
+  height: 520px;
+  border-radius: 4%; /* Rounded corners */
+  background: linear-gradient(to right bottom ,
+   #FFFFFF 0%,
+   #FFFFFF 15%,
+    #999999 30%,
+     #999999 70%
+     
+ 
+    );
+  padding:2px; /* Border thickness */
+  z-index: 150;
+  box-sizing: border-box;
+}
+
+/* Inner box with solid background */
+.grid-list-about {
+  width: 100%;
+  height: 100%;
+  border-radius: 3%; /* Slightly smaller radius */
+  background-color: #000035;
+  padding: 30px;
+  box-sizing: border-box;
+  color: white;
+}
+.double-rec{
+      width: 60px;
+      height: 60px;
+     
+      border-top: 1px solid #ffffff;
+      border-left: 1px solid #ffffff;
+      padding:0;
+      box-sizing: border-box;
+}
+.double-rec-one{
+      width: 90%;
+      height: 90%;
+      border-top: 1px solid #ffffff;
+      border-left: 1px solid #ffffff;
+      padding: 15px;
+      box-sizing: border-box;
+      margin:3px;
+    
+}
+.double-rec-one {
+  white-space: nowrap;  /* Prevents wrapping */
+  font-size: 23px;       /* Adjust as needed */
+}
+
+.double-rec-one span {
+  display: inline;       /* Ensure it's inline, though default is inline */
+}
+
+.tax-icon-about{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 150px;
+  width: 150px;
+  margin: 0 auto; /* Center horizontally inside parent */
+  padding: 10px; /* Optional: space around image */
+  box-sizing: border-box;
+}
+}
+
+
+/* @media (max-width: 768px) {
+
+     .about-image{
+    background-image: url("../../public/images/home/banner/waves.png");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width:100%;
+    height:550px;
+    margin:0;
+    padding:0;
+    
+}
+.about-boxes{
+    margin-top:-50px
+}
+
+.about-head{
+    color:white;
+    text-align:center;
+    padding-top:100px;
+}
+
+.about-para{
+    color:white;
+    text-align:center;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 30px;
+    width:100%;
+    margin:auto;
+    height:auto;
+    border:1px solid white; 
+    line-height:50px;
+}
+.about-boxes {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+} */
+
+@media(max-width:767px){
+    .about-image{
+    background-image: url("../../public/images/home/banner/waves.png");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width:100%;
+    height:800px;
+    margin:0;
+    padding:0;
+    
+}
+/* .about-boxes{
+    margin-top:-100px
+} */
+.about-background{
+  margin-top:50px;
+}
+.about-head{
+    color:white;
+    text-align:center;
+    /* padding-top:150px; */
+}
+
+.about-para{
+    color:white;
+    text-align:center;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    width:100%;
+    margin:auto;
+    height:auto;
+    /* border:1px solid white; */
+    line-height:30px;
+    padding-top: 150px;
+}
+.about-boxes {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr); /* 2 columns */
+  grid-template-rows: repeat(4, 1fr);   /* 2 rows (auto height) */
+  margin:0;
+  row-gap: 100px;
+}
+.grid-item-about {
+  position: relative;
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-left:30px;
+  width: 220px;
+  height: 350px;
+  border-radius: 3%;
+  padding: 1px; /* Simulate border thickness */
+  background: linear-gradient( to right bottom ,
+   
+    
+     #2F45D2 0%,
+          #2F45D2 10%,
+           #2F45D2 20%,
+     #C915A8 35%,
+    
+     #C915A8 75%,
+     #2F45D2 100%
+         
+  );
+  box-sizing: border-box;
+}
+.grid-list-para-about{
+   font-family: 'Inter', sans-serif;
+  font-size: 17px;
+  font-weight: 500; /* Regular weight */
+  text-align:left;
+  line-height: 30px;
+}
+.grid-item-inner-about {
+  width: 100%;
+  height: 100%;
+  background-color: #000035;
+  border-radius: 4%;
+  padding: 20px;
+  color: white;
+  box-sizing: border-box;
+}
+
+
+
+/* Wrapper creates the gradient border */
+.grid-list-wrapper-about {
+  position: absolute;
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  top: 10px;
+  right: -20px;
+  width: 220px;
+  height: 360px;
+  border-radius: 4%; /* Rounded corners */
+  background: linear-gradient(to right bottom ,
+   #FFFFFF 0%,
+   #FFFFFF 15%,
+    #999999 30%,
+     #999999 70%
+     
+ 
+    );
+  padding:2px; /* Border thickness */
+  z-index: 150;
+  box-sizing: border-box;
+}
+
+/* Inner box with solid background */
+.grid-list-about {
+  width: 100%;
+  height: 100%;
+  border-radius: 3%; /* Slightly smaller radius */
+  background-color: #000035;
+  padding: 30px;
+  box-sizing: border-box;
+  color: white;
+}
+
+
+.tax-icon-about {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 150px;
+  width: 150px;
+  margin: 0 auto; /* Center horizontally inside parent */
+  padding: 10px; /* Optional: space around image */
+  box-sizing: border-box;
+}
+.about-head{
+  margin:0;
+  padding:0;
+  font-size:20px
+}
+.about-head>span{
+  display:inline;
+}
+.grid-list-para-about{
+  padding-top:5px;
+  font-size:15px;
+  text-align:center;
+}
+}

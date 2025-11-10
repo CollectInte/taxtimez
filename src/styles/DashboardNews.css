@@ -1,0 +1,99 @@
+/* Wrapper to align content */
+.display-news-form {
+  display: flex;
+  justify-content: flex-start;
+  padding: 40px 5%;
+  min-height: 600px;
+  /* background-color: #f2f2f2; */
+  box-sizing: border-box;
+}
+
+/* Form layout */
+.news-form {
+  width: 60%;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Title */
+.notification-text {
+   text-align:center;
+  font-size: 38px;
+  font-weight: 600;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+/* Each form row */
+.dashboard-news {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Label styling */
+.dashboard-news label {
+  text-align:center;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #080101;
+}
+
+/* Input and Textarea */
+.dashboard-news input,
+.dashboard-news textarea {
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Submit button */
+.form-button {
+  margin-top: 20px;
+  text-align:center;
+}
+
+.form-button button {
+  padding: 12px 30px;
+  font-size: 16px;
+  background-color: #007bff;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.form-button button:hover {
+  background-color: #0056b3;
+}
+
+/* RESPONSIVE STYLES */
+@media (max-width: 1024px) {
+  .news-form {
+    width: 80%;
+  }
+}
+
+@media (max-width: 768px) {
+  .news-form {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .notification-text {
+    font-size: 22px;
+    text-align: center;
+  }
+
+  .form-button button {
+    width: 100%;
+  }
+}

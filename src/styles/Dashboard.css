@@ -1,0 +1,22 @@
+.dashboard-layout {
+  display: flex;
+}
+
+.main-area {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  margin-left: 200px;
+  transition: margin-left 0.3s ease;
+}
+
+.dashboard-layout.sidebar-closed .main-area {
+  margin-left: 60px;
+}
+
+.dashboard-content {
+  padding: 20px;
+  background-color: #000035;
+  min-height: 100vh;
+}
+

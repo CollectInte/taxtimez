@@ -1,0 +1,132 @@
+.admin-container {
+  max-width: 500px;
+  margin: auto;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px; /* for some side spacing on smaller screens */
+  box-sizing: border-box;
+}
+
+.admin-form-wrapper {
+  width: 100%;
+  padding: 40px;
+  background-color: #1e1e1e;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  box-sizing: border-box;
+}
+
+.admin-form-wrapper h2 {
+  color: white;
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 32px;
+}
+
+.admin-form-wrapper input {
+  width: 100%;
+  padding: 14px;
+  margin: 12px 0;
+  font-size: 18px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+.admin-form-wrapper button[type="submit"] {
+  width: 100%;
+  padding: 14px;
+  font-size: 18px;
+  background-color: #007bff;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.admin-form-wrapper button[type="submit"]:hover {
+  background-color: #0056b3;
+}
+
+.admin-form-wrapper p {
+  color: white;
+  text-align: center;
+  margin-top: 15px;
+}
+
+.toggle-button {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.toggle-button button {
+  background: none;
+  border: none;
+  color: rgb(233, 233, 243);
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Responsive media queries */
+
+/* Tablets (width between 768px and 991px) */
+@media (max-width: 991px) and (min-width: 768px) {
+  .admin-container {
+    max-width: 400px;
+    padding: 15px;
+  }
+
+  .admin-form-wrapper {
+    padding: 30px;
+  }
+
+  .admin-form-wrapper h2 {
+    font-size: 28px;
+  }
+
+  .admin-form-wrapper input,
+  .admin-form-wrapper button[type="submit"] {
+    padding: 12px;
+    font-size: 16px;
+  }
+
+  .toggle-button button {
+    font-size: 14px;
+  }
+}
+
+/* Mobile devices (width less than 768px) */
+@media (max-width: 767px) {
+  .admin-container {
+    max-width: 100%;
+    height: auto; /* let height grow if needed */
+    padding: 20px;
+    justify-content: flex-start; /* align to top on mobile */
+    padding-top: 40px;
+  }
+
+  .admin-form-wrapper {
+    padding: 25px 20px;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .admin-form-wrapper h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .admin-form-wrapper input,
+  .admin-form-wrapper button[type="submit"] {
+    padding: 10px;
+    font-size: 16px;
+  }
+
+  .toggle-button button {
+    font-size: 14px;
+  }
+}
